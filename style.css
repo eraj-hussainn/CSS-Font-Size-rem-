@@ -1,0 +1,19 @@
+html{
+    font-size: 1em;
+}
+/* 16*2=32px */
+.main{
+    font-size: 2em;
+}
+/* 16*2=32  32*2=64px heading*/
+.h1{
+   font-size: 2em; 
+}
+/* 16*2=32  32*2=64px paragraph*/
+.p{
+    font-size: 2em;
+}
+/* 16*4=64px paragraph-1*/
+.p2{
+    font-size: 4rem;
+}
